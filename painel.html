@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Auxílio Dzt - Painel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="painel">
+        <h1>Auxílio Dzt</h1>
+        <div class="box">
+            <h2>▾ Sistema Avançado</h2>
+            <label><input type="checkbox"> 120 FPS</label><br>
+            <label><input type="checkbox"> No Recoil</label>
+        </div>
+        <div class="box">
+            <h2>▾ Ajustes de Mira</h2>
+            <label><input type="checkbox"> Aimbot 90%</label><br>
+            <label><input type="checkbox"> Head Trick</label><br>
+            <label><input type="checkbox"> Neural Aim</label>
+            <div class="fov">
+                <label for="fov">FOV</label>
+                <input type="range" id="fov" min="0" max="10" value="0" oninput="fovValue.innerText = this.value">
+                <span id="fovValue">0</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
